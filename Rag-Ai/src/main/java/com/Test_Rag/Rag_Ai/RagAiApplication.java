@@ -1,0 +1,14 @@
+package com.Test_Rag.Rag_Ai;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class RagAiApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(RagAiApplication.class, args);
+	}
+
+}
